@@ -1,0 +1,143 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Resume - Avinash</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background-color: #f8f9fa; scroll-behavior: smooth; }
+    .profile-img { width: 140px; height:140px; object-fit:cover; border-radius: 50%; }
+    .section { margin-bottom: 10px; }
+    .card { margin-bottom: 10px; }
+    h1 { margin-bottom: 5px; }
+    h3 { margin-bottom: 8px; }
+    p { margin-bottom: 5px; } 
+  </style>
+</head>
+<body>
+    <!-- Navbar -->
+     <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Avinash</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav><div class="container" style="margin-top:80px"><!-- Header --><section class="text-center">
+  <img src="blue-circle.jpg" class="profile-img mb-3" alt="Profile">
+  <h1>Avinash Pendem</h1>
+  <p>UI Developer</p>
+</section>
+<!-- About -->
+ <section id="about">
+  <div class="card p-4">
+    <h3>About Me</h3>
+    <p>
+    UI Developer with 2.6 years of proven experience in development, specializing in
+configuration and customization. Strong expertise in front-end development,
+building intuitive, user-friendly interfaces. Consistently deliver high-quality features on time
+while maintaining attention to detail and performance. A dedicated and highly motivated
+professional seeking a challenging role to leverage my technical in delivering
+exceptional user experiences.    </p>
+  </div>
+</section>
+<!-- Skills (Accordion) -->
+ <section id="skills">
+  <h3 class="mb-3">Skills</h3>
+  <div class="accordion">
+    <div class="accordion-item">
+      <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#s1">Frontend</button>
+      <div id="s1" class="accordion-collapse collapse show">
+        <div class="accordion-body">HTML5, CSS3, JavaScript, React</div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#s2">Tools</button>
+      <div id="s2" class="accordion-collapse collapse">
+        <div class="accordion-body">Git, Bootstrap, Copilot, Claude</div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Projects (Cards) -->
+ <section id="projects">
+  <h3 class="mb-3">Projects</h3>
+  <div class="row">
+    <div class="col-md-6">
+      <div class="card mb-3">
+        <div class="card-body">
+          <h5>Legacy Upgrade</h5>
+          <ul>
+            <li>Involved in multiple stages of the Software Development Life Cycle (SDLC) including
+testing, development, production deployment, and support.</li>
+            <li>Developed an application successfully delivered it on time until it went live in production.
+Supported production deployments and handled production support activities,including bug fixes and resolving user-reported issues. And worked on enhancements
+and implemented new functionalities based on requirements.</li>
+            <li>Collaborated regularly with clients and team members to understand business needs
+and translate them into effective technical solutions.</li>
+            <li>Performed Node.js version upgrades for multiple applications to improve performance
+and security.</li>
+            <li>Wrote backend queries to support API development and assisted in frontend–backend
+integration.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card mb-3">
+        <div class="card-body">
+           <h5 class="card-title">Full Stack Application</h5>
+          <ul>
+            <li>Developed a Fee Manager Project which helps to find details from DB based on filters</li>
+            <li>Application will contain multiple filters with Account Numbers, Account Id, Date filters</li>
+            <li>Integrated with DB with accurate data to get proper results based on search using filters</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section><!-- Education (Tabs + Pills) --><section id="education">
+  <h3 class="mb-3">Education</h3>  <!-- Pills -->  <ul class="nav nav-pills mb-3">
+    <li class="nav-item">
+      <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#mca">MCA</button>
+    </li>
+    <li class="nav-item">
+      <button class="nav-link" data-bs-toggle="pill" data-bs-target="#bsc">BSc</button>
+    </li>
+  </ul>  <div class="tab-content">
+    <div class="tab-pane fade show active" id="mca">
+      <div class="card p-3">
+        <h5>Master's in Computer Applications</h5>
+        <p>Lovely Professional University (2021–2023)</p>
+      </div>
+    </div>
+    <div class="tab-pane fade" id="bsc">
+      <div class="card p-3">
+        <h5>Bachelor of Science (Computer Science)</h5>
+        <p>Vikas Group of Institutions (2017–2020)</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Contact -->
+ <section id="contact">
+  <div class="card p-4">
+    <h3>Contact</h3>
+    <form>
+      <input class="form-control mb-2" placeholder="Name">
+      <input class="form-control mb-2" placeholder="Email">
+      <textarea class="form-control mb-2" placeholder="Message"></textarea>
+      <button type="button" class="btn btn-primary">Send</button>
+    </form>
+  </div>
+</section></div><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script></body>
+</html>
